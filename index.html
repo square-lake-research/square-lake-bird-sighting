@@ -143,6 +143,8 @@
   .log-table tr:last-child td{border-bottom:none;}
   .log-table td.td-note{opacity:.7;}
   .card{display:grid;grid-template-columns:96px 1fr auto;gap:16px;background:var(--egret);border:1px solid var(--line);border-radius:14px;padding:14px;align-items:center;}
+  /* Tufted Titmouse: zoom in and trim the lower branch (adjust the inset() values to taste) */
+  img[src*="Baeolophus_bicolor_15"]{object-view-box:inset(8% 15% 30% 15%);object-position:center;}
   .thumb{width:96px;height:96px;border-radius:10px;object-fit:cover;object-position:center top;background:var(--lake-blue-light);}
   .thumb.placeholder{display:flex;align-items:center;justify-content:center;color:var(--cypress);opacity:.5;font-size:11px;text-align:center;padding:6px;}
   .card-body .bird{font-family:'Fraunces',serif;font-weight:600;font-size:17px;margin:0 0 3px;}
@@ -975,7 +977,8 @@ const seedEntries = [
   { id: "2026-12-21-limpkin", date:"2026-12-21", bird:"Limpkin", imageUrl:"https://commons.wikimedia.org/wiki/Special:FilePath/Limpkin_RWD1.jpg", note:"" },
   { id: "2026-12-21-ring-billed-gull", date:"2026-12-21", bird:"Ring-billed Gull", imageUrl:"https://commons.wikimedia.org/wiki/Special:FilePath/Ring_Billed_Gull.jpg", note:"" },
   { id: "2026-12-21-common-gallinule", date:"2026-12-21", bird:"Common Gallinule", imageUrl:"https://commons.wikimedia.org/wiki/Special:FilePath/Common_Gallinule_at_Freedom_Park_in_Naples,_Florida_(31813095324).jpg", note:"" },
-  { id: "2026-12-21-little-blue-heron", date:"2026-12-21", bird:"Little Blue Heron", imageUrl:"https://commons.wikimedia.org/wiki/Special:FilePath/Shark_Valley..bird_Paradise_W_of_Miami...Little_Blue_Heron_(Egretta_caerulea)..._(26361973803).jpg", note:"" }
+  { id: "2026-12-21-little-blue-heron", date:"2026-12-21", bird:"Little Blue Heron", imageUrl:"https://commons.wikimedia.org/wiki/Special:FilePath/Shark_Valley..bird_Paradise_W_of_Miami...Little_Blue_Heron_(Egretta_caerulea)..._(26361973803).jpg", note:"" },
+  { id: "2026-12-21-tufted-titmouse", date:"2026-12-21", bird:"Tufted Titmouse", imageUrl:"https://commons.wikimedia.org/wiki/Special:FilePath/Baeolophus_bicolor_15.jpeg", note:"" }
 ];
 
 const BIRD_INFO = {
@@ -1005,6 +1008,7 @@ const BIRD_INFO = {
   "Roseate Spoonbill": "A pink wading bird with a flat, spoon-shaped bill that it sweeps side to side through shallow water to catch small fish and crustaceans. Its pink color comes from pigments in its diet, and it's a treat to spot at Central Florida lakes and marshes.",
   "Belted Kingfisher": "A stocky, blue-gray bird with a shaggy crest, white collar and a long, heavy bill. It perches over water, then hovers and plunges headfirst to catch fish, announcing itself with a loud rattling call. Males have one blue-gray chest band; females add a rusty one. It winters at Florida lakes from fall through spring.",
   "Ring-billed Gull": "A medium-sized, pale gray and white gull with yellow legs and a yellow bill circled by a thin black ring near the tip. It's the gull most often seen inland, at lakes, parking lots and fields, and it winters across Florida from fall through spring.",
+  "Tufted Titmouse": "A small, soft-gray songbird with a pointed crest, big dark eyes, a black patch above the bill and rusty-orange flanks. A year-round resident of Florida's oak and pine woods and suburban yards, it is bold and noisy, often calling a loud \"peter-peter-peter\" while it forages in small family groups.",
   "Yellow-rumped Warbler": "A sturdy gray-brown warbler with a bright yellow rump and a yellow patch on each side of the chest. It's the most common winter warbler in Florida, flitting through trees and shrubs in loose flocks and calling with a sharp 'chek'.",
   "Palm Warbler": "A small, olive-brown warbler with a rusty cap in breeding plumage and a yellow patch under the tail. It constantly bobs its tail while foraging on the ground, and winters in Florida from fall through spring, often on lawns and lake edges.",
   "Fish Crow":"A smaller, sleeker cousin of the American Crow, best told apart by voice — a short, nasal \"uh-uh\" call rather than the classic \"caw.\" Common around Florida lakes and waterways, where it forages opportunistically for just about anything."
